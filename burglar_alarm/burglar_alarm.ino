@@ -173,7 +173,7 @@ const bool     PIEZO_IS_PASSIVE = true;      // false for an active (self-oscill
 // THE piezo frequency: key clicks, beeps and the alarm all use it. A passive
 // disc is many times louder at its resonance, so find yours with the serial
 // 's' sweep, try it with 'f<Hz>' (e.g. f2400), then put the loudest value here.
-const uint16_t PIEZO_FREQ_HZ    = 2000;
+const uint16_t PIEZO_FREQ_HZ    = 5300;
 // The error beep and the alarm warble's second tone are derived from it (x 3/4).
 const uint16_t KEY_CLICK_GAP_MS  = 15;       // silence before the click so it stands out over
                                              // a beep/warble (and is audible on an active buzzer)
